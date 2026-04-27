@@ -1,0 +1,27 @@
+# Render Blueprint — push this file and click "New → Blueprint" on Render
+services:
+  - type: web
+    name: grocery-ai-backend
+    env: docker
+    plan: starter            # 512MB RAM is too small for Playwright + embeddings; starter recommended
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false          # paste Supabase connection string in dashboard
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ALGORITHM
+        value: HS256
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "1440"
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_WHATSAPP_FROM
+        value: whatsapp:+14155238886
+      - key: FRONTEND_ORIGIN
+        sync: false          # e.g. https://grocery.yourdomain.com

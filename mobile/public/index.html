@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10b981" />
+    <title>Grocery AI</title>
+    <style>
+      :root { color-scheme: light; }
+      html, body { margin: 0; height: 100%; font-family: system-ui, sans-serif; }
+      body {
+        display: flex; align-items: center; justify-content: center;
+        background: #10b981; color: #fff; text-align: center; padding: 24px;
+      }
+      .card { max-width: 320px; }
+      .spinner {
+        width: 36px; height: 36px; border-radius: 50%;
+        border: 3px solid rgba(255,255,255,.3); border-top-color: #fff;
+        margin: 0 auto 16px; animation: spin 1s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="spinner"></div>
+      <h2 style="margin: 0 0 8px;">Grocery AI</h2>
+      <p style="opacity:.85;margin:0;">Connecting…</p>
+    </div>
+  </body>
+</html>

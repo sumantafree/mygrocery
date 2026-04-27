@@ -1,0 +1,12 @@
+# Hostinger cPanel — SPA-style fallback so refreshing /dashboard, /upload, etc.
+# still serves the static export instead of returning 404.
+RewriteEngine On
+RewriteBase /
+
+# Serve real files / folders directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Map clean URLs (/dashboard) to /dashboard/index.html produced by next export
+RewriteRule ^([^.]+)$ $1/index.html [L]

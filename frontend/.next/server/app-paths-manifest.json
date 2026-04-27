@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/deals/page": "app/deals/page.js",
+  "/login/page": "app/login/page.js",
+  "/predictions/page": "app/predictions/page.js",
+  "/upload/page": "app/upload/page.js"
+}

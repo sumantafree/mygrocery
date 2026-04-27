@@ -1,0 +1,29 @@
+{
+  "name": "grocery-ai-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capacitor Android shell for Grocery AI Order Planner",
+  "scripts": {
+    "init:android": "cap add android",
+    "sync": "cap sync android",
+    "open": "cap open android",
+    "run": "cap run android",
+    "build:apk": "cd android && gradlew.bat assembleRelease",
+    "build:aab": "cd android && gradlew.bat bundleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/preferences": "^6.0.2",
+    "@capacitor/splash-screen": "^6.0.2",
+    "@capacitor/status-bar": "^6.0.1",
+    "@capacitor/browser": "^6.0.3",
+    "@capacitor/share": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "typescript": "^5.6.2"
+  }
+}
